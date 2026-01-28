@@ -1,16 +1,11 @@
-import random
+import math
+firstNumber = float(5.18)
+secondNumber = float(9.31)
 
-num = random.randint(1, 100)
-print("Try and guess the number")
-for i in range(10):
-    print("Guess #", 10-i)
-    #print(num)
-    a = int(input("Guess a number "))
-    if a < num:
-        print("Too Low!")
-    elif a > num:
-        print("Too High")
-    else:
-        print("Correct!")
-        exit()
-print("Failure")
+result = float(firstNumber + secondNumber)
+
+print(result)
+
+result =math.exp(result)
+
+print(result)
