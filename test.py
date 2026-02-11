@@ -1,6 +1,33 @@
 import random
+import math
 
+#1____________________________________
 
+base = 3
+height = 5
+area1 = 0.5*base*height
+print("1. {:.2f}".format(area1))
+
+#2____________________________________
+s1 = 4
+s2 = 3
+angle = 95
+angle = (angle * math.pi)/180
+area = 0.5*s1*s2*math.sin(angle)
+print("2 {:.2f}".format(area))
+
+#3___________________________________
+rs1 = 3
+rs2 = 5
+rarea = rs1*rs2 
+print("3. {:.2f}".format(rarea))
+
+#4___________________________________
+ss1 = 3
+sarea = ss1*ss1 
+print("4. {:.2f}".format(sarea))
+
+'''
 def perimeterOfRectangle(length:float, width:float) -> float:
     perimeter = 2 * (length + width)
     return perimeter
@@ -26,7 +53,9 @@ print("The area of the rectangle is: {:.2f}".format(areaRectangle))
 def areaOfTriangle(base:float, height:float):
     area = 0.5*base*height
     return area
-    '''Compute the area of a triangle given the bnase and the height
+    '''
+'''
+    Compute the area of a triangle given the bnase and the height
     
     parameters 
     -----------------
@@ -41,13 +70,14 @@ def areaOfTriangle(base:float, height:float):
         Area of triangle
     
     '''
+'''
 #Call the funtion - note that we are outside of the function thanks to indentation
 triangleBase = float(input("Enter in the Base of the triangle: "))
 trianlgeHeight = float(input("Enter in the height of the triangle: "))
 areaTriangle = areaOfTriangle(triangleBase, trianlgeHeight)
 
 print("The area of the triangle is: ", areaTriangle)
-
+'''
 '''n = 10
 i=1
 sum = 0 
